@@ -1,0 +1,52 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+body{
+    background-color: rgb(245, 230, 204);
+}
+.bg-primary {
+    --bs-bg-opacity: 1;
+    background-color: rgb(253 13 144) !important;
+}
+.navbar{
+    --bs-navbar-brand-font-size: 2rem;
+}
+.nav-link{
+    --bs-nav-link-font-size: 2rem;
+}
+h1 {
+  background: rgb(253 13 144);/*背景色*/
+  padding: 0.5em;/*文字まわり（上下左右）の余白*/
+  width: fit-content;
+  color: #ffffff;
+}
+h1 {
+  position: relative;
+  padding: 0.35em 0.5em;
+  background: rgb(253 13 144);
+  color: #ffffff;
+}
+h1:before {
+  content: " ";
+  position: absolute;
+  top: -16px;
+  left: 0;
+  width: -webkit-calc(100% - 0px);
+  width: calc(100% - 0px);
+  height: 0;
+  border: solid 8px transparent;
+  border-bottom-color: rgb(141, 7, 81);
+}
+.abouth1{
+    margin-top: 20px;
+}
+.homeh1{
+    margin-top: -80px;
+}
